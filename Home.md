@@ -1,5 +1,5 @@
 Welcome to the MyTinySTL wiki! This project uses Chinese documentation and annotations.<br>
-##目录
+## 目录
 * [配置器](https://github.com/Alinshans/MyTinySTL/wiki/allocator)
   * allocator
     * allocate
