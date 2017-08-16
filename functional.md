@@ -1,5 +1,5 @@
 ## 仿函数
-   仿函数，现在称为`函数对象`，包括了 `functional` 和 `hash_functional`，定义在 [functional.h](https://github.com/Alinshans/MyTinySTL/blob/master/MyTinySTL/functional.h) 中。 <br>
+   仿函数，现在称为`函数对象`，定义在 [functional.h](https://github.com/Alinshans/MyTinySTL/blob/master/MyTinySTL/functional.h) 中。 <br>
 ### functional
    * 算术类
       * plus
@@ -25,7 +25,7 @@
       * selectfirst
       * selectsecond
       * projectfirst
-      * projectsecond <br>
+      * projectsecond
       
 ### hash_functional
-  `hash_functional` 中的 hash 函数对象用于计算元素的哈希值(在哈希表中的位置)，对一些内置型别和`mystl::string`做了特化处理。
+  `mystl::hash` 函数对象用于计算元素的哈希值(在哈希表中的位置)，对一些内置型别和容器做了特化处理。
