@@ -120,7 +120,7 @@
          * clear
          * swap
 
-   * [map](https://github.com/Alinshans/MyTinySTL/blob/master/MyTinySTL/map.h)（映射）
+   * [map/multimap](https://github.com/Alinshans/MyTinySTL/blob/master/MyTinySTL/map.h)（映射）
       * constructor
       * operator=
       * Iterators
@@ -137,38 +137,11 @@
          * size
          * max_size
       * Element access
-         * operator[]
-      * Modifiers
-         * insert
-         * erase
-         * clear
-         * swap
-      * Operations
-         * find
-         * count
-         * lower_bound
-         * upper_bound
-         * equal_range
-   * [set](https://github.com/Alinshans/MyTinySTL/blob/master/MyTinySTL/set.h)（集合）
-      * constructor
-      * operator=
-      * Iterators
-         * begin
-         * cbegin
-         * end
-         * cend
-         * rbegin
-         * crbegin
-         * rend
-         * crend
-      * Capacity
-         * empty
-         * size
-         * max_size
-      * Element access
-         * operator[]
          * at
+         * operator[]
       * Modifiers
+         * emplace
+         * emplace_hint
          * insert
          * erase
          * clear
@@ -179,21 +152,54 @@
          * lower_bound
          * upper_bound
          * equal_range
-   * [unordered_map](https://github.com/Alinshans/MyTinySTL/blob/master/MyTinySTL/unordered_map.h)（无序映射）
+   * [set/multiset](https://github.com/Alinshans/MyTinySTL/blob/master/MyTinySTL/set.h)（集合）
+      * constructor
+      * operator=
+      * Iterators
+         * begin
+         * cbegin
+         * end
+         * cend
+         * rbegin
+         * crbegin
+         * rend
+         * crend
+      * Capacity
+         * empty
+         * size
+         * max_size
+      * Modifiers
+         * emplace
+         * emplace_hint
+         * insert
+         * erase
+         * clear
+         * swap
+      * Operations
+         * find
+         * count
+         * lower_bound
+         * upper_bound
+         * equal_range
+   * [unordered_map/unordered_multimap](https://github.com/Alinshans/MyTinySTL/blob/master/MyTinySTL/unordered_map.h)（无序映射）
       * constructor
       * operator=
       * Iterators
          * begin
          * end
+         * cbegin
+         * cend
       * Capacity
          * empty
          * size
          * max_size
       * Element access
+         * at
          * operator[]
       * Modifiers
+         * emplace
+         * emplace_hint
          * insert 
-         * insert_noresize
          * erase
          * clear
          * swap
@@ -202,23 +208,30 @@
          * count
          * equal_range
       * Buckets
-         * reserve
-         * bucker_count
+         * begin
+         * end
+         * cbegin
+         * cend
+         * bucket_count
          * max_bucket_count
-         * elems_in_bucket
-   * [unordered_set](https://github.com/Alinshans/MyTinySTL/blob/master/MyTinySTL/unordered_set.h)（无序集合）
+         * bucket_size
+         * bucket
+   * [unordered_set/unordered_multiset](https://github.com/Alinshans/MyTinySTL/blob/master/MyTinySTL/unordered_set.h)（无序集合）
       * constructor
       * operator=
       * Iterators
          * begin
          * end
+         * cbegin
+         * cend
       * Capacity
          * size
          * max_size
          * empty
       * Modifiers
+         * emplace
+         * emplace_hint
          * insert 
-         * insert_noresize
          * erase
          * clear
          * swap
@@ -227,25 +240,34 @@
          * count
          * equal_range
       * Buckets
-         * reserve   
-         * bucker_count
+         * begin
+         * end
+         * cbegin
+         * cend
+         * bucket_count
          * max_bucket_count
-         * elems_in_bucket
+         * bucket_size
+         * bucket
    * [basic_string](https://github.com/Alinshans/MyTinySTL/blob/master/MyTinySTL/basic_string.h) （字符序列）
       * constructor
       * destructor
       * operator=
       * Iterators
          * begin
+         * cbegin
          * end
+         * cend
          * rbegin
+         * crbegin
          * rend
+         * crend
       * Capacity
          * empty
          * size
          * length
          * max_size
          * capacity
+         * reserve
          * shrink_to_fit
       * Element access
          * operator[]
@@ -255,21 +277,24 @@
          * data
          * c_str
       * Modifiers
+         * append
          * insert
          * erase
+         * push_back
+         * pop_back
          * clear
-         * add_back
-         * add_front
+         * resize
          * operator+=
       * Operations
          * compare
          * substr
-         * remove
-         * remove_if
          * replace
-         * replace
+         * reverse
          * find
          * rfind
+         * find_first_of
+         * find_first_not_of
+         * find_last_of
+         * find_last_not_of
          * count
-         * reverse
          * swap
