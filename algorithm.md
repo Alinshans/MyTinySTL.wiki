@@ -1,18 +1,19 @@
-## 算法
-   * [基本算法](https://github.com/Alinshans/MyTinySTL/blob/master/MyTinySTL/algobase.h)（13个） 定义在 [algobase.h](https://github.com/Alinshans/MyTinySTL/blob/master/MyTinySTL/algobase.h)
+## 算法库
+   * [基本算法](https://github.com/Alinshans/MyTinySTL/blob/master/MyTinySTL/algobase.h)（14个） 定义在 [algobase.h](https://github.com/Alinshans/MyTinySTL/blob/master/MyTinySTL/algobase.h)
+      * min
+      * max
+      * iter_swap
       * copy
       * copy_backward
       * copy_if
       * copy_n
+      * move
+      * move_backward
       * equal
       * fill
       * fill_n
-      * iter_swap
       * lexicographical_compare
-      * max
-      * min
       * mismatch
-      * swap
    * [数值算法](https://github.com/Alinshans/MyTinySTL/blob/master/MyTinySTL/numeric.h)（5个） 定义在 [numeric.h](https://github.com/Alinshans/MyTinySTL/blob/master/MyTinySTL/numeric.h)
       * accumulate
       * adjacent_difference
@@ -29,7 +30,7 @@
       * pop_heap
       * push_heap
       * sort_heap
-   * [其它算法](https://github.com/Alinshans/MyTinySTL/blob/master/MyTinySTL/algo.h)（53个） 定义在 [algo.h](https://github.com/Alinshans/MyTinySTL/blob/master/MyTinySTL/algo.h)
+   * [其它算法](https://github.com/Alinshans/MyTinySTL/blob/master/MyTinySTL/algo.h)（54个） 定义在 [algo.h](https://github.com/Alinshans/MyTinySTL/blob/master/MyTinySTL/algo.h)
       * adjacent_find
       * all_of
       * any_of
@@ -49,6 +50,7 @@
       * inplace_merge
       * is_heap
       * is_sorted
+      * is_permutation
       * lower_bound
       * max_element
       * median
