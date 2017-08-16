@@ -18,8 +18,8 @@ Welcome to the MyTinySTL wiki! This project uses Chinese documentation and annot
   * deque
   * map
   * set
-  * hash_map
-  * hash_set
+  * unordered_map
+  * unordered_set
   * basic_string
 * [算法](https://github.com/Alinshans/MyTinySTL/wiki/algorithm)
   * 基本算法
